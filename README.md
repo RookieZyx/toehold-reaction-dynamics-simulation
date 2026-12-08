@@ -183,3 +183,7 @@ If you use this code, please cite the JACS article above.
 
 If you have any other questions, please contact zyx_whu@whu.edu.cn or
 yzhueh2024@gmail.com.
+
+## License
+
+This project is released under the [MIT License](LICENSE).
