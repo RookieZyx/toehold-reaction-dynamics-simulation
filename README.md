@@ -6,6 +6,9 @@ Code and data for the kinetic modelling in
 > *Self-Stacking Autocatalytic Molecular Circuit with Minimal Catalytic DNA Assembly.*
 > **J. Am. Chem. Soc.** 2023, 145, 2999–3007. https://doi.org/10.1021/jacs.2c11504
 
+> **Note:** This project is now remade and verified by AI to let it become a
+> common method in CHA dynamics.
+
 ![A-CHA scheme](A-CHA.png)
 
 The repository reproduces every rate constant and goodness of fit in
