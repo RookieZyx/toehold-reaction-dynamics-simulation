@@ -1,0 +1,13 @@
+system,figure,table,T0_nM,model,k1_name,k1,k2_name,k2,k1_over_k2,alpha_printed,alpha_used,R2_printed,note
+nonS,1B,S1,25,aac,ka,5.30E-03,kb,2.00E-09,2.65E+06,2.5,2.5,0.991,kb at lower grid bound (upper bound only)
+nonS,1B,S1,10,aac,ka,3.90E-03,kb,2.00E-09,1.95E+06,2.4,2.4,0.981,kb at lower grid bound (upper bound only)
+nonS,1B,S1,5,aac,ka,3.60E-03,kb,2.00E-09,1.80E+06,1.8,1.8,0.993,kb at lower grid bound (upper bound only)
+nonS,1B,S1,1,aac,ka,6.40E-03,kb,2.00E-09,3.20E+06,2.5,2.5,0.997,kb at lower grid bound (upper bound only)
+nonS,1B,S1,0.5,aac,ka,7.90E-03,kb,1.20E-08,6.58E+05,2.5,2.5,0.999,
+nonS,1B,S1,0,leakage,kc,3.80E-05,kd,4.20E-05,0.905,1.9,1.94,0.985,printed kc/kd = 1.11 is kd/kc; alpha printed rounded
+S,1D,S2,25,aac,ka,2.80E-03,kb,2.90E-05,9.66E+01,3.2,3.1,0.994,alpha printed 3.2 but curve generated with 3.1
+S,1D,S2,10,aac,ka,2.90E-03,kb,2.00E-06,1.45E+03,3.0,3.0,0.996,
+S,1D,S2,5,aac,ka,1.60E-03,kb,3.30E-05,4.85E+01,3.0,3.2,0.999,alpha printed 3.0 but curve generated with 3.2
+S,1D,S2,1,aac,ka,3.60E-03,kb,9.00E-06,4.00E+02,3.2,3.2,0.998,
+S,1D,S2,0.5,aac,ka,4.70E-03,kb,5.00E-06,9.40E+02,3.2,3.2,1.000,
+S,1D,S2,0,leakage,kc,2.09E-05,kd,2.50E-05,0.836,5.0,5.0,0.984,printed kc/kd = 1.19 is kd/kc
